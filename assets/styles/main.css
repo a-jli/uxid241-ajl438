@@ -216,6 +216,10 @@ form {
     }
 }
 
+    .register-login {
+        display: flex;
+        flex-direction: row;
+    }
 .no-gap {
     gap: 0;
     justify-content: center;
@@ -617,6 +621,13 @@ fieldset {
             }
         }
     }
+    .recipe-wrapper {
+        form.register-login {
+            display: flex;
+            flex-direction: column;
+        }
+    }
+
 }
 
 @media screen and (max-width: 760px) {
