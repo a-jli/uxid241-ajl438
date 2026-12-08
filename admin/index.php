@@ -4,10 +4,38 @@
     require '../inc/functions.php'; 
     require '../inc/guard.php'; 
     ini_set('display_errors', '1'); error_reporting(E_ALL);
+
+    if (!function_exists('mysqli_execute_query')) {
+function mysqli_execute_query(mysqli $mysql, string $query, ?array $params = null): mysqli_result|bool {
+
+static $last_statement = null;
+ 
+$statement = mysqli_prepare($mysql, $query);
+$last_statement = $statement;
+ 
+if ($params !== null && $params !== []) {
+$types = '';
+foreach ($params as $value) {
+$types .= is_int($value) ? 'i' : (is_float($value) ? 'd' : 's');
+}
+$values = array_values($params);
+mysqli_stmt_bind_param($statement, $types, ...$values);
+}
+
+mysqli_stmt_execute($statement);
+ 
+if (mysqli_stmt_result_metadata($statement) === false) {
+return true;
+}
+ 
+return mysqli_stmt_get_result($statement);
+}
+}
+
+
     $id = (int) get_value('id');
     $errors = [];
     $results = [];
-
 
 
     if ($_SERVER['REQUEST_METHOD'] === 'POST') {
@@ -112,15 +140,14 @@
                         $steps = implode ('*', $step_list);
                             add_steps($conn, $new_id, $steps);
                     } 
-
-
                         
                     header('Location: index.php');
                     exit;
                  } else {
-                    $error = 'There was a problem with your submission.';
+                    $error = 'There was an error with your submission.';
                  }
                 } catch (mysqli_sql_exception $e) {
+                    //this is the one that gets caught on the servers
                     $error = 'There was a problem with your submission.';
                     $e->getMessage(); 
                 }
