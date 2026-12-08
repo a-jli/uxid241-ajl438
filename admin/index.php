@@ -148,8 +148,9 @@ return mysqli_stmt_get_result($statement);
                  }
                 } catch (mysqli_sql_exception $e) {
                     //this is the one that gets caught on the servers
-                    $error = 'There was a problem with your submission.';
-                    $e->getMessage(); 
+                    // $error = 'There was a problem with your submission.';
+                    // $e->getMessage(); 
+                    $error = 'Database error: ' . $e->getMessage();
                 }
                     break;
             case "delete":

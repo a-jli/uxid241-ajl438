@@ -133,11 +133,12 @@ function create_recipe(mysqli $conn,
     category_id,
     servings, 
     time, 
-    calories 
+    calories,
+    steps,
+    images
 ) 
-  VALUES (?, ?, ?, ?, ?, ?, ?, ?)';
-  mysqli_execute_query($conn, $sql, [$title, $subtitle, $description, $ingredients, $category_id, $servings, $time, $calories]);
-  return (int) mysqli_insert_id($conn);
+  VALUES (?, ?, ?, ?, ?, ?, ?, ?, ?, ?)';
+  mysqli_execute_query($conn, $sql, [$title, $subtitle, $description, $ingredients, $category_id, $servings, $time, $calories, '', '']);  return (int) mysqli_insert_id($conn);
 }
 
 function update_recipe(
