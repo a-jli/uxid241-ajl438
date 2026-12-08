@@ -439,7 +439,7 @@ p.smallgap, textarea.smallgap, input.smallgap {
 .recipe-header {
     .vertical {
         flex: 1;
-        max-height: 275px;
+        max-height: 100%;
     }
 }
 
@@ -535,7 +535,6 @@ fieldset {
     flex-direction: row;
     gap: 0.5rem;
     width: 100%;
-    background-color: var(--off-white);
     padding: 1rem;
     border-radius: 0.25rem;
     
@@ -666,6 +665,11 @@ fieldset {
                 max-height: 300px;
             }
         }
+    .recipe-header {
+        .vertical {
+            max-height: 100%;
+        }
+    }
     }
 }
 }
