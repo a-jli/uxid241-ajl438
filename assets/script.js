@@ -1,5 +1,3 @@
-console.log('connected');
-
 const btnAddStep = document.querySelector('#add-step');
 const stepsFieldset = document.querySelector('#steps-fieldset');
 let stepCount = stepsFieldset ? stepsFieldset.querySelectorAll('textarea').length : 0;
@@ -25,4 +23,5 @@ function addStepInput() {
 }
 
 btnAddStep.addEventListener('click', addStepInput);
+
 

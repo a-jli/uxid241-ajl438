@@ -8,9 +8,6 @@
     require 'inc/database.php';
     require 'inc/functions.php';
 
-    $id = (int) get_value('id');
-    $recipe = get_recipe($conn, $id);
-
     $root = '';
     require 'inc/header.php';
 ?>
@@ -27,7 +24,6 @@
 </head>
 <body>
     <main>
-
         <div class="search-filter-wrapper">   
             <form action="index.php" method = "GET">
                 <div> 
@@ -81,6 +77,6 @@
             </div>
             <?php endif ?>
     </main>
-    <script src="assets/script.js"></script>
+    <!-- <script src="assets/script.js"></script> -->
 </body>
 </html>

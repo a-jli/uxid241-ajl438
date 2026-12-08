@@ -27,7 +27,6 @@ require 'inc/header.php';
                     recipes. You can also generate a random recipe if you're 
                     looking for a surprise!</h2>
                 <hr>
-                
                 <h3>Browse Recipes</h3>
                 <p>The home page shows a selection of recipes and a search and filter bar.</p>
                 <p>To look at recipe details, click on the "View Recipe" button.</p>    
@@ -48,6 +47,7 @@ require 'inc/header.php';
                 <h3>Surprise Recipe</h3>
                 <p>The Surprise Me link send the user to a random recipe.</p>
                 <br><br><br><br>
+                
                 <a class="view-recipe-btn lesswide" href="case-study.php">Case Study</a>
 
             </div>

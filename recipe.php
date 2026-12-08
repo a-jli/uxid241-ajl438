@@ -2,6 +2,7 @@
     declare(strict_types=1);
     require 'inc/database.php';
     require 'inc/functions.php'; 
+    
     $id = (int) get_value('id');
     $recipe = get_recipe($conn, $id);
 

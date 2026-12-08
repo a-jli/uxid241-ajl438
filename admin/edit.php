@@ -47,9 +47,7 @@
                     $steps = implode ('*', $step_list);
                         add_steps($conn, $id, $steps);
                 }
-
-
-        header('Location: index.php');
+        header('Location: edit.php?id=' . ($recipe['id']));
         exit;
         }
 
