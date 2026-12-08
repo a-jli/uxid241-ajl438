@@ -31,17 +31,17 @@
     <nav>
         <div class="nav-wrapper">
             <a href="index.php"><h1>IDM 232 Cookbook</h1></a>
-        </div>
-        <div class="burger-stripe">
-            <div class="nav-wrapper">
-                <div class="burger">
-                    <div></div>
-                    <div></div>
-                    <div></div>
+            
+            <div class="burger-stripe">
+                <div class="nav-wrapper">
+                    <div class="burger">
+                        <div></div>
+                        <div></div>
+                        <div></div>
+                    </div>
                 </div>
-        </div>
-        </div>
-    <div class="nav-wrapper">
+            </div>
+        
             <ul class="nav-ul hide">
                 <li><a href="<?= $root; ?>index.php">HOME</a></li>
                 <li><a href="<?= $root; ?>recipe.php?id=<?=$randomId['id']?>">SUPRPISE ME</a></li>

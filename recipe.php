@@ -16,7 +16,7 @@ require 'inc/header.php';
     <meta charset="utf-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>UXID 241 Cookbook - Recipe Template </title>
-    <link rel="icon" type="image/x-icon" href="assets/images/placeholder.png">
+    <link rel="icon" type="image/x-icon" href="assets/images/icon.png">
     <link rel="stylesheet" href="assets/styles/normalize.css">
     <link rel="stylesheet" href="assets/styles/main.css">
 </head>
@@ -33,17 +33,20 @@ require 'inc/header.php';
                                 <h3 class="title"><?= e($recipe['title']) . '<br>'; ?></h3> 
                                 <h4 class="subtitle"><?= e($recipe['subtitle']) . '<br>'; ?></h4>
                                 <div class="recipe-wrapper-pill">
-                                <p class="category"><?= e($recipe['category']); ?></p> 
-                                <p class="calories"><?= (string) $recipe['calories'];?>cal</p> 
-                                <p class="time"><?= (string) $recipe['time']; ?> min</p>
-                            </div>
+                                    <p class="category"><?= e($recipe['category']); ?></p> 
+                                    <p class="calories"><?= (string) $recipe['calories'];?>cal</p> 
+                                    <p class="time"><?= (string) $recipe['time']; ?> min</p>
+                                </div>
                             </div>
                             
                             <?php if ($recipe['images'] === ''): ?>
                             <?php else: ?>
                                 <?php $images = explode ('*', $recipe['images']);?>
-                                <img class="hero-image" src="assets/images/<?= e(end($images)) ?>" alt="">
+                                <div class="hero-wrapper">
+                                    <img class="hero-image" src="assets/images/<?= e(end($images)) ?>" alt="">
+                                </div>
                             <?php endif ?>
+                            
                         </div>
                     </div>
                     <div class="overview-ingredients">
@@ -79,7 +82,7 @@ require 'inc/header.php';
                         <?php endforeach; ?>
                     </div>
                 <?php endif; ?>
-        </div>   
+            </div>   
     </main>
 </body>
 </html>

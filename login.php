@@ -38,7 +38,7 @@ require 'inc/header.php';
     <meta charset="utf-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>UXID 241 Cookbook - Login</title>
-    <link rel="icon" type="image/x-icon" href="assets/images/placeholder.png">
+    <link rel="icon" type="image/x-icon" href="assets/images/icon.png">
     <link rel="stylesheet" href="assets/styles/normalize.css">
     <link rel="stylesheet" href="assets/styles/main.css">
 </head>
@@ -56,7 +56,7 @@ require 'inc/header.php';
                 <button class="left-flat" type="submit">Submit</button>
             </form>
             <br>
-            <a href="register.php">No Account? Register Here!</a>
+            <a href="register.php">No account? Register here!</a>
             <?php if (!empty($error)): ?>
                 <p><?= e($error)?> </p>
             <?php endif?>

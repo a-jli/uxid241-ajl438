@@ -1,5 +1,3 @@
-console.log('connected!');
-
 const burger = document.querySelector('.burger');
 const navUl = document.querySelector('.nav-ul')
 let menuOpen = false;
