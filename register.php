@@ -53,13 +53,16 @@ require 'inc/header.php';
         </form> 
         <br>  
         <a href="login.php">Have an account? Log in here!</a>
+        <br><br>
         <?php if (!empty($error)): ?>
             <p class="red centered"><?= e($error) ?></p>
         <?php endif; ?>
         </div>
         </div>
+        <div class="footer spacer"></div>
+        </div>
 
-
+        
     </main>
 </body>
 </html>

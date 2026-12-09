@@ -100,6 +100,12 @@ main {
     padding-bottom: 1rem;
 }
 
+.footer {
+    height: 4rem;
+}
+.footer.spacer {
+    height: 60vh;
+}
 .recipes-grid.fullwide {
     padding: 1rem 0 1rem 0;
 }
@@ -157,6 +163,11 @@ main {
     width: 100%;
     border-left: 0.25rem solid var(--yellow);
     padding-left: 0.5rem;
+}
+
+.sideline-2 {
+    width: 100%;
+    border: none;
 }
 
 .search-filter-wrapper {
@@ -543,7 +554,11 @@ fieldset {
     }
     background-color: var(--off-white);
     padding: 1rem;
+    gap: 1rem;
     border-radius: 0.25rem;
+    ul {
+        padding-left: 0.5rem;
+    }
 }
 
 .steps-wrapper{
@@ -767,19 +782,59 @@ fieldset {
             }
         }
     }
-
+    .recipe-focus {
+        .title {
+            font-size: 2.75rem;
+        }
+        .subtitle {
+            font-size: 1.75rem;
+        }
+    }
 }
 
 @media screen and (max-width: 760px) {
+    .overview-ingredients {
+        flex-direction: column;
+        gap: 0.5rem;
+        ul {
+            padding-left: 0.5rem;
+        }
+        .sideline-2 {
+            width: 100%;
+            border-left: 0.25rem solid var(--yellow);
+            padding-left: 0.5rem;
+        }
+    }
+    .text-wrapper{
+        width: 100%;
+        .add-recipe-form, h1, h2, h3, h4  {
+            width: 100%;
+        }
+    }
+    .search-filter-wrapper {
+        width: 100%;
+        padding: 0 1rem 0 1rem;
+    }
     .recipes-grid {
         display: flex;
         flex-direction: column;
+        width: 100%;
     }
 
     nav {
         align-items: center;
         .hidden-hr {
             display: flex;
+        }
+    }
+
+    .recipe-focus {
+        width: 100%;
+        .title {
+            font-size: 2.25rem;
+        }
+        .subtitle {
+            font-size: 1.5rem;
         }
     }
 

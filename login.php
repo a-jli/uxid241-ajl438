@@ -47,22 +47,24 @@ require 'inc/header.php';
         <br><br>
         <div class="text-wrapper">        
             <div class="recipe-wrapper smallgap">
-            <br>
-            <h1>Login</h1>
-            <br>
-            <form class="no-gap register-login" method = "post">
-                <input type="email" name="email" placeholder="email" required>
-                <input class="flip" type="password" name="password" placeholder="password" required>
-                <button class="left-flat" type="submit">Submit</button>
-            </form>
-            <br>
-            <a href="register.php">No account? Register here!</a>
-            <?php if (!empty($error)): ?>
-                <p><?= e($error)?> </p>
-            <?php endif?>
+                <br>
+                <h1>Login</h1>
+                <br>
+                <form class="no-gap register-login" method = "post">
+                    <input type="email" name="email" placeholder="email" required>
+                    <input class="flip" type="password" name="password" placeholder="password" required>
+                    <button class="left-flat" type="submit">Submit</button>
+                </form>
+                <br>
+                <a href="register.php">No account? Register here!</a>
+                <?php if (!empty($error)): ?>
+                    <p><?= e($error)?> </p>
+                <?php endif?>
+                <br><br>
+            </div>
         </div>
+        <div class="footer spacer"></div>
         </div>
-
     </main>
 </body>
 </html>

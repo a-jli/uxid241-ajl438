@@ -49,10 +49,9 @@ require 'inc/header.php';
                 <br><br><br><br>
                 
                 <a class="view-recipe-btn lesswide" href="case-study.php">Case Study</a>
-
-            </div>
         </div>
-
+        <div class="footer"></div>
+        </div>
     </main>
 </body>
 </html>
