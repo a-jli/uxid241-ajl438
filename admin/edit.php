@@ -159,7 +159,7 @@ require '../inc/header.php';
                     </div>
                     <div>
                         <h2>Ingredients:</h2>
-                        <ul>
+                        <ul class="sideline-2">
                             <?php 
                                 $ingredients = explode ("*", $recipe['ingredients']);?>
                             <?php foreach ($ingredients as $ingredient):?>
