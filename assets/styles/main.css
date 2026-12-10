@@ -74,6 +74,8 @@ h1, h2, h3, h4, p {
     margin: 0;
 }
 
+
+
 a{
     color: var(--off-black);
 }
@@ -99,6 +101,8 @@ main {
     height: 100%;
     padding-bottom: 1rem;
 }
+
+
 
 .footer {
     height: 4rem;
@@ -153,10 +157,26 @@ main {
 
 .text-wrapper {
     .recipe-wrapper {
-        h1, h2, h3, h4 {
+        p, h1, h2, h3, h4, ul {
             width: 100%;
+            max-width: 70%;
         }
     }
+}
+
+pre {
+    width: 70%;
+    border-radius: 0.5rem;
+    padding: 1rem;
+    color: var(--darkest-orange);
+    background-color: var(--green);
+}
+
+.case-study-img {
+    margin: 1rem;
+    width: 70%;
+    border-radius: 0.5rem;
+    border: 4px solid var(--orange);
 }
 
 .sideline {
@@ -673,6 +693,21 @@ fieldset {
         display: grid;
         grid-template-columns: repeat(4, minmax(0, 1fr));
     }
+    .text-wrapper {
+        .recipe-wrapper {
+            p, h1, h2, h3, h4, ul {
+                max-width: 80%;
+            }
+        }
+    }
+
+    pre {
+        width: 80%;
+    }
+
+    .case-study-img {
+        width: 80%;
+    }
 }
 
 @media screen and (max-width: 1280px) {
@@ -837,6 +872,23 @@ fieldset {
             font-size: 1.5rem;
         }
     }
+    .text-wrapper {
+        .recipe-wrapper {
+            p, h1, h2, h3, h4, ul {
+                max-width: 100%;
+            }
+        ul {
+            padding-left: 1rem;
+        }
+        }
+    }
 
+    pre {
+        width: 100%;
+    }
+
+    .case-study-img {
+        width: 100%;
+    }
 
 }
