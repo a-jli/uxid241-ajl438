@@ -21,5 +21,8 @@ Delete Recipe
 
 To search through recipes, type into the search bar and press the "Search" button.
 
+## Case Study
+https://digmstudents.westphal.drexel.edu/~ajl438/idm232-cookbook/case-study.php
+
 ## AI use
 No AI used.
